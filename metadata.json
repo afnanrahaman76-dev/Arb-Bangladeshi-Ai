@@ -1,0 +1,6 @@
+{
+  "name": "ARB AI (Bangla)",
+  "description": "An advanced AI chat and assistant bot with voice, image generation, and knowledge search capabilities in Bangla.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
